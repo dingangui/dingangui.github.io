@@ -3,7 +3,7 @@ cv:
     Experience:
       - company: Tencent IEG, Game AI Engine
         position: Qingyun Program (青云计划) Research Intern
-        location: China
+        location: Hangzhou, China
         start_date: 2026-08
         end_date: present
         summary: Mentored by Yazhen Yuan, Principal Game Engine Developer at Tencent.
@@ -12,7 +12,7 @@ cv:
 
       - company: Huawei 2012 Laboratories, Central Media Technology Institute
         position: Research Intern, Image and Video Engineering
-        location: China
+        location: Hangzhou, China
         start_date: 2025-01
         end_date: 2025-12
         summary: Mentored by Xiaogang Xu, Staff AIGC Scientist at Huawei Top Minds.
@@ -38,30 +38,51 @@ cv:
         end_date: 2020-06
         score: 3.84 / 4.5; ranked 1 / 61 (Top 1.7%)
 
-    "Publications ":
-      - label: "2026"
-        details: >-
-          <ul class="items">
-            <li><a href="https://openreview.net/forum?id=wBfJTBlM5d" target="_blank">SpeedVFI: One-step Diffusion for Efficient Video Frame Interpolation</a> — <em>ICML</em></li>
-            <li><a href="https://doi.org/10.1109/ICASSP55912.2026.11464045" target="_blank">FC-VFI: Faithful and Consistent Video Frame Interpolation for High-FPS Slow Motion Video Generation</a> — <em>ICASSP Oral</em></li>
-            <li><a href="https://doi.org/10.1007/s11263-025-02623-z" target="_blank">FreerCustom: Training-Free Multi-Concept Customization for Image and Video Generation</a> — <em>IJCV</em></li>
-            <li><a href="https://aclanthology.org/2026.acl-long.921/" target="_blank">Less is More: Improving LLM Reasoning with Minimal Test-Time Intervention</a> — <em>ACL</em></li>
-            <li><a href="https://doi.org/10.1109/TMM.2026.3722101" target="_blank">MAP: Matting Any Portrait with Depth Priors and Synthetic Data</a> — <em>IEEE TMM</em></li>
-          </ul>
+    Publications:
+      - title: "SpeedVFI: One-step Diffusion for Efficient Video Frame Interpolation"
+        publisher: ICML 2026
+        releaseDate: 2026
+        url: https://openreview.net/forum?id=wBfJTBlM5d
 
-      - label: "2025"
-        details: >-
-          <ul class="items">
-            <li><a href="https://ojs.aaai.org/index.php/AAAI/article/view/34405" target="_blank">Channel Merging: Preserving Specialization for Merged Experts</a> — <em>AAAI Oral</em></li>
-            <li><a href="https://openaccess.thecvf.com/content/ICCV2025W/Responsible-Imaging/html/Pan_Boosting_Diffusion-Based_Text_Image_Super-Resolution_Model_Towards_Generalized_Real-World_Scenarios_ICCVW_2025_paper.html" target="_blank">Boosting Diffusion-Based Text Image Super-Resolution Model Towards Generalized Real-World Scenarios</a> — <em>ICCVW</em></li>
-          </ul>
+      - title: "FC-VFI: Faithful and Consistent Video Frame Interpolation for High-FPS Slow Motion Video Generation"
+        publisher: ICASSP 2026 — Oral Presentation
+        releaseDate: 2026
+        url: https://doi.org/10.1109/ICASSP55912.2026.11464045
 
-      - label: "2024"
-        details: >-
-          <ul class="items">
-            <li><a href="https://openaccess.thecvf.com/content/CVPR2024/html/Ding_FreeCustom_Tuning-Free_Customized_Image_Generation_for_Multi-Concept_Composition_CVPR_2024_paper.html" target="_blank">FreeCustom: Tuning-Free Customized Image Generation for Multi-Concept Composition</a> — <em>CVPR</em></li>
-            <li><a href="https://proceedings.iclr.cc/paper_files/paper/2024/hash/dd9c5ce8803e1898d438e636fbae0236-Abstract-Conference.html" target="_blank">Object-Aware Inversion and Reassembly for Image Editing</a> — <em>ICLR</em></li>
-          </ul>
+      - title: "FreerCustom: Training-Free Multi-Concept Customization for Image and Video Generation"
+        publisher: International Journal of Computer Vision (IJCV)
+        releaseDate: 2026
+        url: https://doi.org/10.1007/s11263-025-02623-z
+
+      - title: "Less is More: Improving LLM Reasoning with Minimal Test-Time Intervention"
+        publisher: ACL 2026
+        releaseDate: 2026
+        url: https://aclanthology.org/2026.acl-long.921/
+
+      - title: "MAP: Matting Any Portrait with Depth Priors and Synthetic Data"
+        publisher: IEEE Transactions on Multimedia (TMM)
+        releaseDate: 2026
+        url: https://doi.org/10.1109/TMM.2026.3722101
+
+      - title: "Channel Merging: Preserving Specialization for Merged Experts"
+        publisher: AAAI 2025 — Oral Presentation
+        releaseDate: 2025
+        url: https://ojs.aaai.org/index.php/AAAI/article/view/34405
+
+      - title: Boosting Diffusion-Based Text Image Super-Resolution Model Towards Generalized Real-World Scenarios
+        publisher: ICCVW 2025
+        releaseDate: 2025
+        url: https://openaccess.thecvf.com/content/ICCV2025W/Responsible-Imaging/html/Pan_Boosting_Diffusion-Based_Text_Image_Super-Resolution_Model_Towards_Generalized_Real-World_Scenarios_ICCVW_2025_paper.html
+
+      - title: "FreeCustom: Tuning-Free Customized Image Generation for Multi-Concept Composition"
+        publisher: CVPR 2024
+        releaseDate: 2024
+        url: https://openaccess.thecvf.com/content/CVPR2024/html/Ding_FreeCustom_Tuning-Free_Customized_Image_Generation_for_Multi-Concept_Composition_CVPR_2024_paper.html
+
+      - title: Object-Aware Inversion and Reassembly for Image Editing
+        publisher: ICLR 2024
+        releaseDate: 2024
+        url: https://proceedings.iclr.cc/paper_files/paper/2024/hash/dd9c5ce8803e1898d438e636fbae0236-Abstract-Conference.html
 
     Projects:
       - name: Pretraining World Action Models with Action-Free Human Videos via Latent Transition Supervision
@@ -107,7 +128,11 @@ cv:
       - title: Second Prize, Chinese College Student Computer Design Competition
         date: 2018
 
-      - title: Outstanding Volunteer and Advanced Individual in Social Practice Activities
+      - title: Outstanding Volunteer
+        date: 2018
+        awarder: Nanjing Agricultural University
+
+      - title: Advanced Individual in Social Practice Activities
         date: 2018
         awarder: Nanjing Agricultural University
 
