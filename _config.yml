@@ -130,10 +130,10 @@ lsi: false # produce an index for related posts
 
 # Pagination
 pagination:
-  enabled: true
+  enabled: false
 
 related_blog_posts:
-  enabled: true
+  enabled: false
   max_related: 5
 
 # Giscus comments (RECOMMENDED)
@@ -204,6 +204,7 @@ exclude:
   - AGENTS.md
   - al-folio-upgrade-report.md
   - assets/img/template_error.png
+  - assets/jupyter/blog.ipynb
   - assets/json/resume.json
   - assets/pdf/example_pdf.pdf
   - assets/video/tutorial_al_folio.mp4
@@ -224,6 +225,7 @@ exclude:
   - readme_preview/
   - gems/
   - migrations/
+  - test/
   - vendor
 keep_files:
   - CNAME
