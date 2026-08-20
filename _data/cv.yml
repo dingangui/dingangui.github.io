@@ -1,57 +1,110 @@
 cv:
-  name: Ganggui Ding
-  label: Ph.D. Student in Computer Vision
-  email: dingangui@zju.edu.cn
-  location: Hangzhou, China
-  image: ""
-  summary: Researcher in generative AI, diffusion models, large multimodal foundation models, image customization, and video frame interpolation.
-
-  social_networks:
-    - network: GitHub
-      username: dingangui
-
   sections:
+    Experience:
+      - company: Tencent IEG, Game AI Engine
+        position: Qingyun Program (青云计划) Research Intern
+        location: China
+        start_date: 2026-08
+        end_date: present
+        summary: Mentored by Yazhen Yuan, Principal Game Engine Developer at Tencent.
+        highlights:
+          - Researching efficient generative AI frame synthesis for game scenarios.
+
+      - company: Huawei 2012 Laboratories, Central Media Technology Institute
+        position: Research Intern, Image and Video Engineering
+        location: China
+        start_date: 2025-01
+        end_date: 2025-12
+        summary: Mentored by Xiaogang Xu, Staff AIGC Scientist at Huawei Top Minds.
+        highlights:
+          - Developed video interpolation methods based on video generation models, surpassing conventional interpolation models in generation quality and inference efficiency.
+
     Education:
       - institution: Zhejiang University
         location: Hangzhou, China
-        area: Computer Science
+        area: Computer Science and Technology, CAD&CG Lab
         studyType: Ph.D.
-        start_date: 2020
+        start_date: 2020-09
         end_date: present
         highlights:
           - Advised by Chunhua Shen and Hao Chen.
+          - Research interests include image and video generation and efficient reasoning for foundation models.
 
       - institution: Nanjing Agricultural University
         location: Nanjing, China
         area: Network Engineering
         studyType: B.S.
-        start_date: 2016
-        end_date: 2020
+        start_date: 2016-09
+        end_date: 2020-06
+        score: 3.84 / 4.5; ranked 1 / 61 (Top 1.7%)
 
-    Open Source Projects:
-      - name: OIR
-        date: 2024
-        url: https://github.com/aim-uofa/OIR
-        summary: An efficient approach for image editing based on diffusion models.
+    "Publications ":
+      - label: "2026"
+        details: >-
+          <ul class="items">
+            <li><a href="https://openreview.net/forum?id=wBfJTBlM5d" target="_blank">SpeedVFI: One-step Diffusion for Efficient Video Frame Interpolation</a> — <em>ICML</em></li>
+            <li><a href="https://doi.org/10.1109/ICASSP55912.2026.11464045" target="_blank">FC-VFI: Faithful and Consistent Video Frame Interpolation for High-FPS Slow Motion Video Generation</a> — <em>ICASSP Oral</em></li>
+            <li><a href="https://doi.org/10.1007/s11263-025-02623-z" target="_blank">FreerCustom: Training-Free Multi-Concept Customization for Image and Video Generation</a> — <em>IJCV</em></li>
+            <li><a href="https://aclanthology.org/2026.acl-long.921/" target="_blank">Less is More: Improving LLM Reasoning with Minimal Test-Time Intervention</a> — <em>ACL</em></li>
+            <li><a href="https://doi.org/10.1109/TMM.2026.3722101" target="_blank">MAP: Matting Any Portrait with Depth Priors and Synthetic Data</a> — <em>IEEE TMM</em></li>
+          </ul>
 
-      - name: FreeCustom
-        date: 2024
-        url: https://github.com/aim-uofa/FreeCustom
-        summary: A tuning-free method for customized image generation for multi-concept composition.
+      - label: "2025"
+        details: >-
+          <ul class="items">
+            <li><a href="https://ojs.aaai.org/index.php/AAAI/article/view/34405" target="_blank">Channel Merging: Preserving Specialization for Merged Experts</a> — <em>AAAI Oral</em></li>
+            <li><a href="https://openaccess.thecvf.com/content/ICCV2025W/Responsible-Imaging/html/Pan_Boosting_Diffusion-Based_Text_Image_Super-Resolution_Model_Towards_Generalized_Real-World_Scenarios_ICCVW_2025_paper.html" target="_blank">Boosting Diffusion-Based Text Image Super-Resolution Model Towards Generalized Real-World Scenarios</a> — <em>ICCVW</em></li>
+          </ul>
+
+      - label: "2024"
+        details: >-
+          <ul class="items">
+            <li><a href="https://openaccess.thecvf.com/content/CVPR2024/html/Ding_FreeCustom_Tuning-Free_Customized_Image_Generation_for_Multi-Concept_Composition_CVPR_2024_paper.html" target="_blank">FreeCustom: Tuning-Free Customized Image Generation for Multi-Concept Composition</a> — <em>CVPR</em></li>
+            <li><a href="https://proceedings.iclr.cc/paper_files/paper/2024/hash/dd9c5ce8803e1898d438e636fbae0236-Abstract-Conference.html" target="_blank">Object-Aware Inversion and Reassembly for Image Editing</a> — <em>ICLR</em></li>
+          </ul>
+
+    Projects:
+      - name: Pretraining World Action Models with Action-Free Human Videos via Latent Transition Supervision
+        summary: A world action model pretraining method that uses latent actions as transition-level supervision to learn robotic action priors from human videos without action labels.
+
+      - name: Science and Technology Innovation 2030 - Major Project of New Generation Artificial Intelligence
+        summary: Research on fine-grained portrait matting in complex scenes using depth priors and synthetic-data-driven boundary modeling.
 
     Honors and Awards:
+      - title: Guoqiang Scholarship (国强奖学金)
+        date: 2025
+        awarder: Zhejiang University
+
+      - title: Five-Good Graduate Student (五好研究生)
+        date: 2025
+        awarder: Zhejiang University
+
+      - title: Outstanding Graduate Student (优秀研究生)
+        date: 2024
+        awarder: Zhejiang University
+
+      - title: Outstanding Graduate Student Cadre (优秀研究生干部)
+        date: 2024
+        awarder: Zhejiang University
+
+      - title: Jiangsu Province Outstanding Graduate
+        date: 2020
+
       - title: Excellent Graduate
         date: 2020
         awarder: Nanjing Agricultural University
 
-      - title: Honorable Mention of Interdisciplinary Contest in Modeling (ICM)
+      - title: Honorable Mention, Mathematical Contest in Modeling / Interdisciplinary Contest in Modeling
         date: 2019
 
       - title: Jin Shanbao Scholarship
         date: 2018
         awarder: Nanjing Agricultural University
 
-      - title: Second Prize in the Chinese College Student Computer Design Competition
+      - title: Grand Prize, Jiangsu Computer Design Competition
+        date: 2018
+
+      - title: Second Prize, Chinese College Student Computer Design Competition
         date: 2018
 
       - title: Outstanding Volunteer and Advanced Individual in Social Practice Activities
@@ -59,15 +112,10 @@ cv:
         awarder: Nanjing Agricultural University
 
     Academic Interests:
-      - name: Diffusion Models
+      - name: Image and Video Generation
         icon: fa-solid fa-tag
-        keywords: "Image Customization, Human Face Customization, Instruction Models, Large Multimodal Models"
+        keywords: "Video Frame Interpolation, Customized Generation, World Action Models"
 
-      - name: 3D Reconstruction
+      - name: Efficient Reasoning for Foundation Models
         icon: fa-solid fa-tag
-        keywords: "3D Generation, SLAM"
-
-    Interests:
-      - name: Hobbies
-        icon: fa-solid fa-heart
-        keywords: "Geography, Photography, Honor of Kings"
+        keywords: "Test-Time Intervention, Model Merging, Inference Optimization"

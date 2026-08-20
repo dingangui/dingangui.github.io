@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Ph.D. Student in Computer Vision
+subtitle: Ph.D. Student in Generative AI and Computer Vision
 
 profile:
   align: right
@@ -25,6 +25,8 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Hello! I am Ganggui, a fifth-year (2020-now) Ph.D. student of CAD&CG Lab, College of Computer Science and Technology, Zhejiang University, under the supervision of Prof. [Chunhua Shen](https://cshen.github.io) and [Hao Chen](https://scholar.google.com/citations?user=FaOqRpcAAAAJ). Currently, I am also serving as a Research Intern at Huawei 2012 Laboratory, mentored by Dr. [Xiaogang Xu](https://xuxiaogang.com). My research focuses on advancing generative AI technologies, particularly in the domains of Diffusion Models and Large Multimodal Foundation Models, focusing on image customization, video frame interpolation.
+Hello! I am Ganggui Ding, a Ph.D. student at the CAD&CG Lab, College of Computer Science and Technology, Zhejiang University, supervised by Prof. [Chunhua Shen](https://cshen.github.io) and [Hao Chen](https://stan-haochen.github.io). My research focuses on image and video generation and efficient reasoning for foundation models.
+
+I am currently a Qingyun Program (青云计划) Research Intern with the Game AI Engine team at Tencent IEG, working with [Yazhen Yuan](https://yuanyazhen.github.io) on efficient generative frame synthesis for games. In 2025, I was a Research Intern at Huawei 2012 Laboratories, mentored by Dr. [Xiaogang Xu](https://xuxiaogang.com), where I worked on generation-based video frame interpolation.
 
 [Email](mailto:dingangui@zju.edu.cn) / [CV](/cv/) / [Google Scholar](https://scholar.google.com/citations?user=ghX2VWkAAAAJ) / [Github](https://github.com/dingangui)
