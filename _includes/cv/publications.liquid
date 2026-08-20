@@ -46,6 +46,15 @@
             {% if entry.publisher %}
               <h6 class="ml-1 ml-md-4" style="font-size: 0.95rem">
                 <em>{{ entry.publisher }}</em>
+                {% if entry.oral %}
+                  <span
+                    class="badge font-weight-bold"
+                    style="margin-left: 0.5rem; border-radius: 9999px; background-color: var(--global-highlight-color); padding: 0.25rem 0.6rem; color: #fff !important; font-style: normal; white-space: nowrap"
+                  >
+                    <i class="fa-solid fa-trophy" style="color: #fff"></i>
+                    Oral Presentation
+                  </span>
+                {% endif %}
               </h6>
             {% endif %}
 
@@ -66,6 +75,15 @@
             {% if entry.publisher %}
               <h6 class="ml-1 ml-md-4" style="font-size: 0.95rem">
                 <em>{{ entry.publisher }}</em>
+                {% if entry.oral %}
+                  <span
+                    class="badge font-weight-bold"
+                    style="margin-left: 0.5rem; border-radius: 9999px; background-color: var(--global-highlight-color); padding: 0.25rem 0.6rem; color: #fff !important; font-style: normal; white-space: nowrap"
+                  >
+                    <i class="fa-solid fa-trophy" style="color: #fff"></i>
+                    Oral Presentation
+                  </span>
+                {% endif %}
               </h6>
             {% endif %}
 

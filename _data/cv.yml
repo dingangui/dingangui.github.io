@@ -45,7 +45,8 @@ cv:
         url: https://openreview.net/forum?id=wBfJTBlM5d
 
       - title: "FC-VFI: Faithful and Consistent Video Frame Interpolation for High-FPS Slow Motion Video Generation"
-        publisher: ICASSP 2026 — Oral Presentation
+        publisher: ICASSP 2026
+        oral: true
         releaseDate: 2026
         url: https://doi.org/10.1109/ICASSP55912.2026.11464045
 
@@ -65,7 +66,8 @@ cv:
         url: https://doi.org/10.1109/TMM.2026.3722101
 
       - title: "Channel Merging: Preserving Specialization for Merged Experts"
-        publisher: AAAI 2025 — Oral Presentation
+        publisher: AAAI 2025
+        oral: true
         releaseDate: 2025
         url: https://ojs.aaai.org/index.php/AAAI/article/view/34405
 

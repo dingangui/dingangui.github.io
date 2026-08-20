@@ -1,0 +1,16 @@
+{% comment %}
+  Render oral presentations as non-interactive award badges instead of action links.
+{% endcomment %}
+
+{% if entry.oral %}
+  {% capture entryyear %}
+    {{ entryyear }}
+    <span
+      class="badge font-weight-bold"
+      style="margin-left: 0.5rem; border-radius: 9999px; background-color: var(--global-highlight-color); padding: 0.3rem 0.65rem; color: #fff !important; font-style: normal; white-space: nowrap"
+    >
+      <i class="fa-solid fa-trophy" style="color: #fff"></i>
+      Oral Presentation
+    </span>
+  {% endcapture %}
+{% endif %}
