@@ -1,0 +1,80 @@
+{% comment %}
+  Local al_folio_cv override: preserve the native awards layout while showing
+  the year badge only once for each contiguous year group.
+{% endcomment %}
+
+{% assign previous_year = '' %}
+<ul class="card-text font-weight-light list-group list-group-flush" style="list-style: none; padding-left: 0">
+  {% for entry in entries %}
+    {% capture award_date %}
+      {% if entry.date %}{{ entry.date }}{% endif %}
+    {% endcapture %}
+    {% assign award_date = award_date | strip %}
+    {% assign award_year = award_date | split: '-' | slice: 0, 1 | join: '' %}
+    {% assign show_year = false %}
+    {% if award_year != '' and award_year != previous_year %}
+      {% assign show_year = true %}
+    {% endif %}
+
+    <li class="list-group-item" style="list-style: none">
+      <div class="row">
+        {% if award_date != '' %}
+          <div class="col-xs-2 col-sm-2 col-md-2 text-center">
+            {% if show_year %}
+              <table class="table-cv">
+                <tbody>
+                  <tr>
+                    <td>
+                      <span class="badge font-weight-bold danger-color-dark text-uppercase align-middle" style="min-width: 75px">
+                        {{- award_year -}}
+                      </span>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            {% endif %}
+          </div>
+          <div class="col-xs-10 col-sm-10 col-md-10 mt-2 mt-md-0">
+            {% if entry.url %}
+              <h6 class="title font-weight-bold ml-1 ml-md-4">
+                <a href="{{ entry.url }}">{{ entry.title }}</a>
+              </h6>
+            {% elsif entry.title %}
+              <h6 class="title font-weight-bold ml-1 ml-md-4">{{ entry.title }}</h6>
+            {% endif %}
+
+            {% if entry.awarder %}
+              <h6 class="ml-1 ml-md-4" style="font-size: 0.95rem">{{ entry.awarder }}</h6>
+            {% endif %}
+
+            {% if entry.summary %}
+              <p class="ml-1 ml-md-4">{{ entry.summary | markdownify | remove: '<p>' | remove: '</p>' }}</p>
+            {% endif %}
+          </div>
+        {% else %}
+          <div class="col-xs-12 col-sm-12 col-md-12">
+            {% if entry.url %}
+              <h6 class="title font-weight-bold ml-1 ml-md-4">
+                <a href="{{ entry.url }}">{{ entry.title }}</a>
+              </h6>
+            {% elsif entry.title %}
+              <h6 class="title font-weight-bold ml-1 ml-md-4">{{ entry.title }}</h6>
+            {% endif %}
+
+            {% if entry.awarder %}
+              <h6 class="ml-1 ml-md-4" style="font-size: 0.95rem">{{ entry.awarder }}</h6>
+            {% endif %}
+
+            {% if entry.summary %}
+              <p class="ml-1 ml-md-4">{{ entry.summary | markdownify | remove: '<p>' | remove: '</p>' }}</p>
+            {% endif %}
+          </div>
+        {% endif %}
+      </div>
+    </li>
+
+    {% if award_year != '' %}
+      {% assign previous_year = award_year %}
+    {% endif %}
+  {% endfor %}
+</ul>
