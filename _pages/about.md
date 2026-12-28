@@ -30,3 +30,5 @@ Hello! I am Ganggui Ding, a Ph.D. student at the CAD&CG Lab, College of Computer
 I am currently a Qingyun Program (青云计划) Research Intern with the Game AI Engine team at Tencent IEG, working with [Yazhen Yuan](https://yuanyazhen.github.io) on efficient generative frame synthesis for games. In 2025, I was a Research Intern at Huawei 2012 Laboratories, mentored by Dr. [Xiaogang Xu](https://xuxiaogang.com), where I worked on generation-based video frame interpolation.
 
 [Email](mailto:dingangui@zju.edu.cn) / [CV](/cv/) / [Google Scholar](https://scholar.google.com/citations?user=ghX2VWkAAAAJ) / [Github](https://github.com/dingangui)
+
+🚲 **For fun**, I built <a href="https://dingangui.github.io/zju-game/" target="_blank" rel="noopener noreferrer">Cycling Through Zijingang (骑过紫金港)</a>, a 3D browser game where you can explore my university campus by bike. *Best played on desktop.*
