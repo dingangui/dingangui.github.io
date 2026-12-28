@@ -31,4 +31,4 @@ I am currently a Qingyun Program (青云计划) Research Intern with the Game AI
 
 [Email](mailto:dingangui@zju.edu.cn) / [CV](/cv/) / [Google Scholar](https://scholar.google.com/citations?user=ghX2VWkAAAAJ) / [Github](https://github.com/dingangui)
 
-🚲 **For fun**, I built <a href="https://dingangui.github.io/zju-game/" target="_blank" rel="noopener noreferrer">Cycling Through Zijingang (骑过紫金港)</a>, a 3D browser game where you can explore my university campus by bike. *Best played on desktop.*
+🚲 **For fun**, I built <a href="https://dingangui.github.io/zju-game/" target="_blank" rel="noopener noreferrer">Cycling Through Zijingang (骑过紫金港)</a>, a 3D browser game where you can explore my university campus by bike. _Best played on desktop._
